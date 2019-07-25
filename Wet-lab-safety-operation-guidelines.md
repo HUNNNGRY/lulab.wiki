@@ -17,33 +17,33 @@
 ![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/%E4%B8%AA%E4%BA%BA%E9%98%B2%E6%8A%A4.png "个人防护")
 
 **2. 生物安全柜使用规范**
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/%E7%94%9F%E7%89%A9%E5%AE%89%E5%85%A8%E6%9F%9C.png "生物安全柜使用规范")
+![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/%E7%94%9F%E7%89%A9%E5%AE%89%E5%85%A8%E6%9F%9C.png "生物安全柜使用规范")
 
 **3. 冰箱与冰柜的使用和维护**
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/%E5%86%B0%E7%AE%B1%E4%B8%8E%E5%86%B0%E6%9F%9C%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8C%E7%BB%B4%E6%8A%A4.png "冰箱与冰柜的使用和维护")
+![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/%E5%86%B0%E7%AE%B1%E4%B8%8E%E5%86%B0%E6%9F%9C%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8C%E7%BB%B4%E6%8A%A4.png "冰箱与冰柜的使用和维护")
 除此之外，从冰箱和冰柜取放样品或试剂，请尽量快速取放，关好冰箱或冰柜的门，避免其温度升高损坏样品和试剂，或者结冰导致抽屉难以拉开。尤其-80℃冰箱，更需特别注意快速取放，及时关好冰箱门。
 
 **4. 实验室污染区**
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/WechatIMG24.jpeg "实验室污染区")
+![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/WechatIMG24.jpeg "实验室污染区")
 实验室污染区主要集中在进行**凝胶电泳和显影的试验台**上（如上图所示），虽然核酸染料Gelsafe具有油性大分子结构，理论上不能穿透细胞膜进入细胞内，但是其仍具有一定的诱变性。所以在此区域操作**请务必做好个人防护**。
 
 **5. 实验室消毒与灭菌**
 * 消毒与灭菌
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/%E6%B6%88%E6%AF%92%E4%B8%8E%E7%81%AD%E8%8F%8C.png "消毒与灭菌")
+  ![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/%E6%B6%88%E6%AF%92%E4%B8%8E%E7%81%AD%E8%8F%8C.png "消毒与灭菌")
 * 75%酒精
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/75%25%E4%B9%99%E9%86%87%E6%B6%88%E6%AF%92%E6%B6%B2.png "75%酒精")
+  ![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/75%25%E4%B9%99%E9%86%87%E6%B6%88%E6%AF%92%E6%B6%B2.png "75%酒精")
 * 84消毒液
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/84%E6%B6%88%E6%AF%92%E6%B6%B2.png "84消毒液")
+  ![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/84%E6%B6%88%E6%AF%92%E6%B6%B2.png "84消毒液")
 * 紫外灯
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/%E7%B4%AB%E5%A4%96%E7%81%AF.png "紫外灯")
+  ![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/%E7%B4%AB%E5%A4%96%E7%81%AF.png "紫外灯")
 * 高压蒸汽灭菌锅
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/高压灭菌.png "高压蒸汽灭菌锅")
+  ![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/高压灭菌.png "高压蒸汽灭菌锅")
 ## 三、实验室废弃物处理
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%BA%9F%E5%BC%83%E7%89%A9%E5%A4%84%E7%90%861.png "废弃物分类")
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%BA%9F%E5%BC%83%E7%89%A9%E5%A4%84%E7%90%86.png "废弃物处理")
+![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%BA%9F%E5%BC%83%E7%89%A9%E5%A4%84%E7%90%861.png "废弃物分类")
+![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/%E5%AE%9E%E9%AA%8C%E5%AE%A4%E5%BA%9F%E5%BC%83%E7%89%A9%E5%A4%84%E7%90%86.png "废弃物处理")
 目前，清华大学生物废弃物处理平台仅处理**固态感染性废物**，不包括：废液、损伤性废弃物（注射器针头、缝合针、手术刀、破碎玻璃制品等）、药物性废弃物（如抗生素、致癌药物、免疫抑制剂等）、病理性废弃物（实验动物组织、器官、尸体、切片等）。生活垃圾一律不准放入生物废弃物垃圾袋中。待处置的生物废弃物应放置于**专用垃圾袋和垃圾桶**中，垃圾袋标签处要填写内容并系好袋口[实验室生物废弃物标签模板](https://drive.google.com/open?id=1RdeAOP8rMCRjqI9EAJlVDHW9J5q-H-zT)。各实验室于**每个工作日上午9:00之前将垃圾袋放置于实验室门口处**，由平台工作人员统一收集。具体请参考[清华大学实验室生物废弃物处理流程](https://drive.google.com/open?id=19l4qcKRHi79zW5Isvg3wWepUe7eqdyqh)。
 ## 四、实验室暴露感染与应急处理
-![alt text](https://github.com/lulab/intranet/blob/master/wetlab/safety/%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%9A%B4%E9%9C%B2%E6%84%9F%E6%9F%93%E4%B8%8E%E5%BA%94%E6%80%A5%E5%A4%84%E7%90%86%E5%89%AF%E6%9C%AC.png "实验室暴露感染与应急处理")
+![alt text](https://github.com/HUNNNGRY/lulab/blob/master/safety/%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%9A%B4%E9%9C%B2%E6%84%9F%E6%9F%93%E4%B8%8E%E5%BA%94%E6%80%A5%E5%A4%84%E7%90%86%E5%89%AF%E6%9C%AC.png "实验室暴露感染与应急处理")
 ## 五、实验室试剂耗材采购途径
 目前，实验室试剂耗材主要在以下两个平台采购：
 
@@ -63,7 +63,3 @@
 
 ## 六、附件
 [清华大学实验室生物废弃物处理指南](https://github.com/lulab/intranet/wiki/%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E5%AE%9E%E9%AA%8C%E5%AE%A4%E7%94%9F%E7%89%A9%E5%BA%9F%E5%BC%83%E7%89%A9%E5%A4%84%E7%90%86%E6%8C%87%E5%8D%97)
-
-
-
-
